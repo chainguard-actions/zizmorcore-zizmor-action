@@ -8,6 +8,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 | Version | Tag | Upstream commit | Hardening report |
 |---------|-----|-----------------|------------------|
+| v0.10.0 | [`v0.10.0`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/tree/v0.10.0) | [`1e39f8d`](https://github.com/zizmorcore/zizmor-action/commit/1e39f8d373aa54ec2f761ee0c382a90848d21b38) | [`HARDENING.md`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/blob/v0.10.0/HARDENING.md) |
 | v0.10.0-rc1 | [`v0.10.0-rc1`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/tree/v0.10.0-rc1) | [`7bb00a7`](https://github.com/zizmorcore/zizmor-action/commit/7bb00a7818c4d515db0e8288a84e3d9d643647d0) | [`HARDENING.md`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/blob/v0.10.0-rc1/HARDENING.md) |
 | v0.5.2 | [`v0.5.2`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/tree/v0.5.2) | [`71321a2`](https://github.com/zizmorcore/zizmor-action/commit/71321a20a9ded102f6e9ce5718a2fcec2c4f70d8) | — |
 | v0.5.3 | [`v0.5.3`](https://github.com/chainguard-actions/zizmorcore-zizmor-action/tree/v0.5.3) | [`b1d7e1f`](https://github.com/zizmorcore/zizmor-action/commit/b1d7e1fb5de872772f31590499237e7cce841e8e) | — |
